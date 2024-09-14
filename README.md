@@ -2,7 +2,9 @@
 
 ![Gradient Theme logo](./banner.png)
 
-# 警告
+English | [中文文档](./README-zh.md)
+
+# Warning
 
 如果你对 VSCode 已损坏警告提示非常介意的话，**不推荐**使用此主题。
 
@@ -10,13 +12,33 @@
 
 老实说，我一开始也是很介意，后来我忽略了已损坏警告提示后，再也不介意了。
 
+# 灵感
+
+有一天我看到了一个自已修改 VSCode 主题 CSS 文件的视频，
+
+于是我觉得我可以使用相同的方式来制作一个 VSCode 渐变效果 CSS 文件，
+
+然后我就开始使用 Custom CSS and JS Loader 插件来加载自定义的渐变 CSS，
+
+后来许多人觉得我的渐变主题非常好看，希望也能在自己的 VSCode 上能使用它，
+
+但是如果要使用它的话，需要安装插件还需要我给他们一份 CSS 文件，这太麻烦了！
+
+于是我去学习了如何制作一个 VSCode 主题插件，做出了这个渐变色主题插件。
+
 # 主题
 
 ### Gradient Bearded Theme Arc
 
-![Gradient Theme text](./theme.png)
+![Gradient Theme text](./gradient-bearded-theme-arc.png)
 
 我基于 [Bearded Theme](https://marketplace.visualstudio.com/items?itemName=BeardedBear.beardedtheme) 里 Arc 主题，给它添加了渐变效果。
+
+### Gradient Dracula Theme
+
+![Gradient Theme text](./gradient-dracula-theme.png)
+
+我基于 [Dracula Theme](https://marketplace.visualstudio.com/items?itemName=dracula-theme.theme-dracula) ，给它添加了渐变效果。
 
 ## 安装
 
@@ -87,6 +109,10 @@
 7. 提交一份 PR ，请注意并非所有建议都能被接受
 
 ## 感谢
+
+感谢 Lun Dev ,让我有了制作这个渐变主题的灵感。 🙏
+
+**[Lun Dev](https://www.youtube.com/@lundeveloper)**
 
 感谢以下主题的作者为开源做出贡献。🙏 我在以下主题的基础上为各个主题制作了渐变效果。
 
