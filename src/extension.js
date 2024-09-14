@@ -7,14 +7,12 @@ const diff = require('semver/functions/diff')
  * @param {vscode.ExtensionContext} context
  */
 function activate(context) {
-  vscode.window.showInformationMessage('1')
-  this.extensionName = 'shaobeichen.gradient-theme'
+  this.extensionName = 'RobbOwen.synthwave-vscode'
   this.cntx = context
 
-  const config = vscode.workspace.getConfiguration('gradient_theme')
+  const config = vscode.workspace.getConfiguration('synthwave84')
 
   let disableGlow = config && config.disableGlow ? !!config.disableGlow : false
-  vscode.window.showInformationMessage('2')
 
   let brightness = parseFloat(config.brightness) > 1 ? 1 : parseFloat(config.brightness)
   brightness = brightness < 0 ? 0 : brightness
@@ -25,11 +23,7 @@ function activate(context) {
     .toUpperCase()
   let neonBrightness = parsedBrightness
 
-  vscode.window.showInformationMessage('3')
-
-  let disposable = vscode.commands.registerCommand('gradient_theme.enableNeon', function () {
-    vscode.window.showInformationMessage('6')
-
+  let disposable = vscode.commands.registerCommand('synthwave84.enableNeon', function () {
     const isWin = /^win/.test(process.platform)
     const appDir = path.dirname(require.main.filename)
     const base = appDir + (isWin ? '\\vs\\code' : '/vs/code')
@@ -67,13 +61,13 @@ function activate(context) {
       if (!isEnabled) {
         // delete synthwave script tag if there
         let output = html.replace(
-          /^.*(<!-- gradient-theme --><script src="neondreams.js"><\/script><!-- gradient-theme -->).*\n?/gm,
+          /^.*(<!-- SYNTHWAVE 84 --><script src="neondreams.js"><\/script><!-- NEON DREAMS -->).*\n?/gm,
           '',
         )
         // add script tag
         output = html.replace(
           /\<\/html\>/g,
-          `	<!-- gradient-theme --><script src="neondreams.js"></script><!-- gradient-theme -->\n`,
+          `	<!-- SYNTHWAVE 84 --><script src="neondreams.js"></script><!-- NEON DREAMS -->\n`,
         )
         output += '</html>'
 
@@ -110,14 +104,10 @@ function activate(context) {
     }
   })
 
-  let disable = vscode.commands.registerCommand('gradient_theme.disableNeon', uninstall)
-
-  vscode.window.showInformationMessage('4')
+  let disable = vscode.commands.registerCommand('synthwave84.disableNeon', uninstall)
 
   context.subscriptions.push(disposable)
   context.subscriptions.push(disable)
-
-  vscode.window.showInformationMessage('5')
 }
 exports.activate = activate
 
@@ -147,7 +137,7 @@ function uninstall() {
   if (isEnabled) {
     // delete synthwave script tag if there
     let output = html.replace(
-      /^.*(<!-- gradient-theme --><script src="neondreams.js"><\/script><!-- gradient-theme -->).*\n?/gm,
+      /^.*(<!-- SYNTHWAVE 84 --><script src="neondreams.js"><\/script><!-- NEON DREAMS -->).*\n?/gm,
       '',
     )
     fs.writeFileSync(htmlFile, output, 'utf-8')
